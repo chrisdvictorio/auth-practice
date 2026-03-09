@@ -18,14 +18,18 @@ public class Task {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
+    @Setter
     @Column(unique = true, nullable = false)
     private String title;
 
+    @Setter
     private String description;
 
+    @Setter
     @Enumerated(EnumType.STRING)
     private TaskDifficulty difficulty;
 
+    @Setter
     @Enumerated(EnumType.STRING)
     private TaskStatus status = TaskStatus.PENDING;
 

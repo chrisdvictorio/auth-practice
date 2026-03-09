@@ -1,5 +1,9 @@
 package victorio.example.task_manager.exception;
 
+/**
+ * Exception thrown when a requested resource is not found.
+ * Results in HTTP 404 status code.
+ */
 public class ResourceNotFoundException extends RuntimeException {
 
     public ResourceNotFoundException(String message) {

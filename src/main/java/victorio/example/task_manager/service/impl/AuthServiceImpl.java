@@ -15,6 +15,7 @@ import victorio.example.task_manager.dto.response.AuthResponse;
 import victorio.example.task_manager.entity.Role;
 import victorio.example.task_manager.entity.User;
 import victorio.example.task_manager.entity.enums.RoleType;
+import victorio.example.task_manager.exception.BadRequestException;
 import victorio.example.task_manager.exception.ResourceNotFoundException;
 import victorio.example.task_manager.repository.RoleRepository;
 import victorio.example.task_manager.repository.UserRepository;
